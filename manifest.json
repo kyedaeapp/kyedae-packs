@@ -1,96 +1,96 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-25",
   "packs": [
     {
       "code": "de",
       "name": "German",
-      "version": 1,
+      "version": 2,
       "word_count": 850,
-      "size_bytes": 3819938,
-      "sha256": "ee50173afe9cb541b1552cb7f668435096c2e7d624eb8de069e4c456a6a05eea",
-      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.0.0/de-v1.zip"
+      "size_bytes": 3804506,
+      "sha256": "6f6cf84f389421d108963c958403e80af38564a933b059c1c23824146fb8d75d",
+      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.1.0/de-v2.zip"
     },
     {
       "code": "nl",
       "name": "Dutch",
-      "version": 1,
+      "version": 2,
       "word_count": 850,
-      "size_bytes": 3802510,
-      "sha256": "f3474e57a89adb751dd03b7e19fc1a805bd285ba83497e08e02d637f537893c7",
-      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.0.0/nl-v1.zip"
+      "size_bytes": 3787125,
+      "sha256": "4e129413cb25810e3bd73eafef12a9a2928dc2d8700410a99f4c2581d139068d",
+      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.1.0/nl-v2.zip"
     },
     {
       "code": "es",
       "name": "Spanish",
-      "version": 1,
+      "version": 2,
       "word_count": 850,
-      "size_bytes": 3807238,
-      "sha256": "0d63e38273dbcb711b21ab69529cc5879be0180cd45e2e1f2cda245712233c29",
-      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.0.0/es-v1.zip"
+      "size_bytes": 3791883,
+      "sha256": "3ef97c7e713369225fdae6a7078f1edd5ea90341b33d763e53c091d193a2aa5c",
+      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.1.0/es-v2.zip"
     },
     {
       "code": "ru",
       "name": "Russian",
-      "version": 1,
+      "version": 2,
       "word_count": 850,
-      "size_bytes": 3783577,
-      "sha256": "0e6ec70b1b2c73a2694c8712d9f782bfe62e1e4da6a65f2175edf6cfdfa39990",
-      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.0.0/ru-v1.zip"
+      "size_bytes": 3767966,
+      "sha256": "5aa31293b03eeeef4e868aa32b29787a7432ebfaab19a95e1118e62714ccd753",
+      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.1.0/ru-v2.zip"
     },
     {
       "code": "fr",
       "name": "French",
-      "version": 1,
+      "version": 2,
       "word_count": 850,
-      "size_bytes": 3628448,
-      "sha256": "0521c12ca56f00f7497beab1b50ec43b2a0cda956110551b98fb6f09f4ed750d",
-      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.0.0/fr-v1.zip"
+      "size_bytes": 3614772,
+      "sha256": "ee7ad9e24d2cd2ec774faeabceff4a88f770c401cd0ca6880fcef2c2c3aa1cac",
+      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.1.0/fr-v2.zip"
     },
     {
       "code": "it",
       "name": "Italian",
-      "version": 1,
+      "version": 2,
       "word_count": 850,
-      "size_bytes": 3931051,
-      "sha256": "3a6c5b4af5331a4d28b4b1de362afef01539b5541d231536167574374e39175f",
-      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.0.0/it-v1.zip"
+      "size_bytes": 3919277,
+      "sha256": "ec858e58bd0d2b69dfaf4db7c0dfe976059ae273eaf5d71766ca8fc3ccfe8892",
+      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.1.0/it-v2.zip"
     },
     {
       "code": "sv",
       "name": "Swedish",
-      "version": 1,
+      "version": 2,
       "word_count": 850,
-      "size_bytes": 3900082,
-      "sha256": "e8513ba009cf89b9cc5c4572bbd7fef83835e0e0b8a53bc4316e63494bf596a8",
-      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.0.0/sv-v1.zip"
+      "size_bytes": 3885290,
+      "sha256": "bd2c79be492a55660312d4e12136fe59398beb0906cf4bd8221a93f7900392df",
+      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.1.0/sv-v2.zip"
     },
     {
       "code": "ko",
       "name": "Korean",
-      "version": 1,
+      "version": 2,
       "word_count": 850,
-      "size_bytes": 3720993,
-      "sha256": "a3fbf1e5b1733de7ba6102b79b6fd1d87417e222ed30c46b2d3f89f65184d2f0",
-      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.0.0/ko-v1.zip"
+      "size_bytes": 3706770,
+      "sha256": "93215e09aa5baccd51537e30201a4637f3e0ba0c8fa90296e00660ccdd132b52",
+      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.1.0/ko-v2.zip"
     },
     {
       "code": "zh",
       "name": "Chinese",
-      "version": 1,
+      "version": 2,
       "word_count": 850,
-      "size_bytes": 3554231,
-      "sha256": "6685b7a32d225e73bdd5819db4fb5a36c540940f144bab6fd404adf0f70c3b36",
-      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.0.0/zh-v1.zip"
+      "size_bytes": 3539394,
+      "sha256": "f3637046d2bbea055a962807c2a52bf702ed22a0d633050d580f40fafa4d84c7",
+      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.1.0/zh-v2.zip"
     },
     {
       "code": "ja",
       "name": "Japanese",
-      "version": 1,
+      "version": 2,
       "word_count": 850,
-      "size_bytes": 3567186,
-      "sha256": "7ce87f8b13572cc2b981626dfbef1ceaad30a5cc53c38a3eee0c8c9881f58319",
-      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.0.0/ja-v1.zip"
+      "size_bytes": 3551854,
+      "sha256": "825dd9db2bab10d0c5e61ce666888d6bc0f12d45302c36fd938ce8bfbe321bd8",
+      "url": "https://github.com/kyedaeapp/kyedae-packs/releases/download/packs-v1.1.0/ja-v2.zip"
     }
   ]
 }
